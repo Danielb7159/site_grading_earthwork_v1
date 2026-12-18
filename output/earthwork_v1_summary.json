@@ -1,0 +1,83 @@
+{
+  "project": "site_grading_earthwork_v1",
+  "graded_dxf": "output/site_v1_graded.dxf",
+  "total_cut_bank_m3": 2336.8,
+  "cut_loose_m3": 2921.0,
+  "total_fill_comp_m3": 1340.8,
+  "fill_bank_needed_m3": 1541.92,
+  "net_cut_fill_balance_m3": 794.88,
+  "estimated_truck_trips": 230,
+  "avg_haul_km": 0.25,
+  "estimated_haul_hours": 5.23,
+  "cost_breakdown_kes": {
+    "cut_cost_kes": 1518920.0,
+    "fill_cost_kes": 1099456.0,
+    "haul_cost_kes": 87343.0,
+    "trench_cost_kes": 662400.0,
+    "road_cost_kes": 639000.0,
+    "drain_cost_kes": 857600.0,
+    "total_civil_cost_kes": 4864719.0
+  },
+  "pads": [
+    {
+      "pad_id": "PAD-CTRL",
+      "name": "Control & Operations",
+      "area_m2": 504.0,
+      "delta_grade_m": 0.8,
+      "cut_bank_m3": 403.2,
+      "fill_comp_m3": 0.0,
+      "haul_km": 0.25,
+      "haul_m3_km": 100.8
+    },
+    {
+      "pad_id": "PAD-PROC",
+      "name": "Process Bay A",
+      "area_m2": 748.0,
+      "delta_grade_m": 1.6,
+      "cut_bank_m3": 1196.8,
+      "fill_comp_m3": 0.0,
+      "haul_km": 0.25,
+      "haul_m3_km": 299.2
+    },
+    {
+      "pad_id": "PAD-STOR",
+      "name": "Material & Spare Yard",
+      "area_m2": 864.0,
+      "delta_grade_m": -0.9,
+      "cut_bank_m3": 0.0,
+      "fill_comp_m3": 777.6,
+      "haul_km": 0.25,
+      "haul_m3_km": 194.4
+    },
+    {
+      "pad_id": "PAD-SUB",
+      "name": "Step-Down Substation Pad",
+      "area_m2": 660.0,
+      "delta_grade_m": 1.0,
+      "cut_bank_m3": 660.0,
+      "fill_comp_m3": 0.0,
+      "haul_km": 0.25,
+      "haul_m3_km": 165.0
+    },
+    {
+      "pad_id": "PAD-TANK",
+      "name": "Retention & Service Pad",
+      "area_m2": 704.0,
+      "delta_grade_m": -0.8,
+      "cut_bank_m3": 0.0,
+      "fill_comp_m3": 563.2,
+      "haul_km": 0.25,
+      "haul_m3_km": 140.8
+    },
+    {
+      "pad_id": "PAD-WEIGH",
+      "name": "Gate & Weighbridge Pad",
+      "area_m2": 384.0,
+      "delta_grade_m": 0.2,
+      "cut_bank_m3": 76.8,
+      "fill_comp_m3": 0.0,
+      "haul_km": 0.25,
+      "haul_m3_km": 19.2
+    }
+  ]
+}

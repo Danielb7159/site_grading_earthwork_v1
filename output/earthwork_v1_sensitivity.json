@@ -1,0 +1,11 @@
+{
+  "trials": 5000,
+  "mean_cost_kes": 4865657.6,
+  "var_95_kes": 5480266.53,
+  "cvar_95_kes": 5667924.72,
+  "scenarios_kes": {
+    "favorable": 4475541.48,
+    "base_case": 4864719.0,
+    "adverse_weather_fuel": 5643074.04
+  }
+}
